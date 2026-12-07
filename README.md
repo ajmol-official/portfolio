@@ -15,27 +15,47 @@
 
 ---
 
+### About Me
+
+I'm a **UI/UX Designer with 3+ years of experience** designing scalable digital products across web and mobile. I specialize in UX systems, design systems, and AI-augmented design workflows (`Claude → Figma → Claude`) that turn ideas into high-fidelity prototypes and shipped products.
+
+---
+
 ### Work Experience
 
-- **Sr. UI/UX Designer** · **Antripe** *(Nov 2025 — Present)*  
-  Lead end-to-end product design across multiple products, scale a design system across 3+ products, and accelerate delivery with an AI prototyping pipeline (`Claude → v0 → Figma / Framer`).
+#### **Sr. UI/UX Designer** · Antripe *(Nov 2025 — Present)*
+- Lead end-to-end product design across multiple products, owning full lifecycle from discovery to delivery.
+- Leverage an AI-accelerated pipeline (`Claude → Figma → Claude`) to move from concept to high-fidelity prototypes.
+- Build and scale a design system across 3+ products, reducing UI inconsistencies.
+- Conduct user research, collaborate cross-functionally, and mentor designers.
 
-- **UI/UX Designer** · **TiCON System** *(Jul 2023 — Oct 2025)*  
-  Translated client briefs into web & mobile designs, built reusable UI component libraries, introduced AI-assisted ideation, and managed full handoff to QA.
+#### **UI/UX Designer** · TiCON System *(Jul 2023 — Oct 2025)*
+- Translated client briefs into wireframes and high-fidelity designs for web and mobile.
+- Introduced AI-assisted ideation to speed up early-stage concepts.
+- Built reusable UI components to standardize design and improve developer handoff.
+- Managed full design lifecycle from workshops to QA.
 
-- **UX Designer** · **UUMOO** *(Nov 2022 — Apr 2023)*  
-  Partnered with product and engineering to deliver consistent cross-platform UX through user testing and iterative, data-driven improvements.
+#### **UX Designer** · UUMOO *(Nov 2022 — Apr 2023)*
+- Worked with product & engineering on consistent cross-platform UX.
+- Conducted user testing & translated insights into design improvements.
+- Improved usability & engagement through iterative, data-driven design.
 
 ---
 
 ### Featured Project
-- **[TheBookCircle](https://thebookcircle.org)** — Founder, Product Designer & Developer. A community-driven platform for sharing, exchanging, and discovering books. Designed end-to-end in Figma and built with React, TypeScript, and Supabase.
+
+- **[TheBookCircle](https://thebookcircle.org)** — Founder, Product Designer & Developer  
+  A community-driven platform for sharing, exchanging, and discovering books. Conceived, designed end-to-end in Figma, and built with React, TypeScript, and Supabase.
+
+---
 
 ### Skills & Workflow
+
 - **Design & Systems:** Figma, Framer, Design Systems, Component Libraries, Token Architecture, User Research, Usability Testing
-- **Build & AI Workflow:** React, TypeScript, HTML/CSS, Supabase, AI Ideation & Rapid Prototyping (`Claude`, `v0`, `Antigravity`)
+- **Build & AI Workflow:** React, TypeScript, HTML/CSS, Supabase, AI Ideation & Rapid Prototyping (`Claude`, `Figma`, `Antigravity`)
 
 ### Let's Connect
+
 - Portfolio: [behance.net/ajmalh](https://www.behance.net/ajmalh)
 - LinkedIn: [linkedin.com/in/ajmol-h](https://linkedin.com/in/ajmol-h/)
 - Email: [ajmol539@gmail.com](mailto:ajmol539@gmail.com)
