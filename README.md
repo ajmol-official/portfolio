@@ -1,7 +1,7 @@
 <h1 align="center">Hi there, I'm Ajmol Hossain.</h1>
 
 <p align="center">
-  <strong>Sr. UI/UX Designer at Antripe</strong> · Founder of <a href="https://thebookcircle.org">TheBookCircle</a><br>
+  <strong>Sr. UI/UX Designer at Antripe</strong> ·
   Designing scalable digital products and shipping AI-accelerated interfaces from concept to production.
 </p>
 
