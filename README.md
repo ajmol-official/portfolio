@@ -44,8 +44,12 @@ I'm a **UI/UX Designer with 3+ years of experience** designing scalable digital 
 
 ### Featured Project
 
-- **[TheBookCircle](https://thebookcircle.org)** — Founder, Product Designer & Developer  
-  A community-driven platform for sharing, exchanging, and discovering books. Conceived, designed end-to-end in Figma, and built with React, TypeScript, and Supabase.
+#### **[The Book Circle](https://thebookcircle.org)** — Product Designer · Developer (AI) *(● Live)*
+*A community-driven platform for sharing, exchanging, and discovering books. Conceived, designed, and built from the ground up.*
+- **Product Strategy:** Defined the product vision, features, and user experience.
+- **UI/UX Design:** Designed end-to-end flows, interfaces, & design system in Figma.
+- **Frontend Development:** Built with React and TypeScript using AI-assisted workflows (Antigravity).
+- **Backend Prototyping:** Implemented core authentication, database, and storage functionality using Supabase.
 
 ---
 
